@@ -1,0 +1,14 @@
+# Your job data
+*.db
+*.db-*
+*.sqlite3
+
+# Secrets, such as API keys
+.env
+
+# Recreated by uv and Python
+.venv/
+__pycache__/
+
+# Created by macOS
+.DS_Store
